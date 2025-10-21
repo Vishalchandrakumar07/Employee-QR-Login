@@ -27,3 +27,6 @@ export default function ScanPage() {
     </div>
   );
 }
+
+// Disable static pre-rendering
+export const dynamic = "force-dynamic";
