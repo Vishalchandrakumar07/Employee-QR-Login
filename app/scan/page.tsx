@@ -16,6 +16,8 @@ export default function ScanPage() {
           else setMessage(`✅ Welcome ${data.name}! Checked in at ${data.time}`);
         })
         .catch(() => setMessage("Error verifying QR code"));
+    } else {
+      setMessage("Invalid QR");
     }
   }, [token]);
 
